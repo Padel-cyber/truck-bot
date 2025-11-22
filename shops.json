@@ -1,0 +1,111 @@
+[
+  {
+    "name": "KAMA Truck & Trailer Repair",
+    "address": "1220 Armstrong St, Algonquin, IL 60102, United States",
+    "latitude": 42.179667,
+    "longitude": -88.308126,
+    "phone": "Not provided"
+  },
+  {
+    "name": "RADIATOR OF ORLANDO",
+    "address": "3122 Shader Rd, Orlando, FL 32808, United States",
+    "phone": "+14074389321",
+    "rating": 4.6
+  },
+  {
+    "name": "All Tires",
+    "address": "252 N Lincoln Ave, Lebanon, PA 17046, United States",
+    "phone": "+17174504527",
+    "rating": 4.2
+  },
+  {
+    "name": "Tacoma Truck Repair Center",
+    "address": "7402 Pacific Hwy E, Milton, WA 98354, United States",
+    "phone": "+12532315500",
+    "rating": 4.2
+  },
+  {
+    "name": "Gutierrez Tire Inc",
+    "address": "14820 Aloma St, Lost Hills, CA 93249, United States",
+    "phone": "+18776371437",
+    "rating": 4.6
+  },
+  {
+    "name": "P & S Road Service",
+    "address": "5460 N US Hwy 441, Ocala, FL 34475, United States",
+    "phone": "+13528400988",
+    "rating": 4.4
+  },
+  {
+    "name": "Holbrook Truck Repair",
+    "address": "34.903946, -110.180734",
+    "phone": "+19289850287",
+    "rating": 4.9,
+    "latitude": 34.9041849,
+    "longitude": -110.1808788
+  },
+  {
+    "name": "Michael M Golightly & Associates",
+    "address": "3900 E Huntington Dr, Flagstaff, AZ 86004, United States",
+    "phone": "+18002888473",
+    "rating": 4.9,
+    "latitude": 35.2153367,
+    "longitude": -111.5916305
+  },
+  {
+    "name": "Murphys Heavy Towing, Off-Road Recovery & Semi Truck Repair",
+    "address": "5385 N Dodge Ave, Flagstaff, AZ 86004, United States",
+    "phone": "+19288535202",
+    "rating": 4.8,
+    "latitude": 35.2290139,
+    "longitude": -111.5707113
+  },
+  {
+    "name": "SAFE AND FAST SEMI TRUCK REPAIR SHOP",
+    "address": "33.532201, -112.397686",
+    "phone": "+16023596982",
+    "rating": 4.5,
+    "latitude": 33.5320811,
+    "longitude": -112.3973732
+  },
+  {
+    "name": "OK Tire Store Commercial Center",
+    "address": "Fargo, ND 58102, United States",
+    "phone": "+17012778426",
+    "rating": 4.6,
+    "latitude": 46.877229,
+    "longitude": -96.789821
+  },
+  {
+    "name": "Mega Cargo Freight Inc",
+    "address": "124, Dallas, TX 75220, United States",
+    "phone": "-",
+    "rating": 4.8,
+    "latitude": 32.769608,
+    "longitude": -96.8232192
+  },
+  {
+    "name": "INDIAN TRUCK & TRAILER REPAIR SHOP Indiana",
+    "address": "Edon, OH 43518, United States",
+    "phone": "+13174943838",
+    "rating": 4.9,
+    "latitude": 41.556367,
+    "longitude": -84.7690441
+  },
+  {
+    "name": "A1 Truck and Tire Service LLC",
+    "address": "1979 Eldridge Ave, Twin Falls, ID 83301, United States",
+    "phone": "+12086438440",
+    "rating": 4.6,
+    "latitude": 42.5412217,
+    "longitude": -114.4434286
+  },
+  {
+    "name": "Rosen Tire Service -COMMERCIAL TRUCK TIRES",
+    "address": "5000 Industrial Hwy, Gary, IN 46406, United States",
+    "phone": "+16677666677",
+    "rating": 4.8,
+    "latitude": 41.6138351,
+    "longitude": -87.399125
+  }
+]
